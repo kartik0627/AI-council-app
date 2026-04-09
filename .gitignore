@@ -1,0 +1,36 @@
+# Environment / secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Node
+node_modules/
+frontend/node_modules/
+base44/node_modules/
+
+# Build output
+frontend/dist/
+base44/dist/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Database (optional — remove this line if you want to commit the DB)
+*.db
+
+# Misc
+*.zip
+*.docx
+acquisitions.zip

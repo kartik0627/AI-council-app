@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  background: #0C0D1A;
+  color: #E8ECF8;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes spin        { to { transform: rotate(360deg); } }
+@keyframes fadeUp      { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
+@keyframes pulse       { 0%,100% { opacity:1; } 50% { opacity:0.4; } }
+@keyframes gradShift   { 0%,100% { background-position:0% 50%; } 50% { background-position:100% 50%; } }
+@keyframes shimmer     { 0% { background-position:-400px 0; } 100% { background-position:400px 0; } }
+@keyframes borderPulse { 0%,100% { opacity:0.5; } 50% { opacity:1; } }
+
+.skeleton {
+  background: linear-gradient(90deg, #1A1C2E 25%, #22243A 50%, #1A1C2E 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.6s infinite linear;
+  border-radius: 4px;
+}
+
+.gradient-title {
+  background: linear-gradient(90deg, #E11D48, #7C3AED, #4F46E5);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradShift 4s ease infinite;
+}
+
+.btn-gradient {
+  background: linear-gradient(90deg, #7C3AED, #0EA5E9, #7C3AED);
+  background-size: 200% auto;
+  animation: gradShift 3s ease infinite;
+}
+
+/* Markdown prose */
+.prose { line-height: 1.75; font-size: 13px; }
+.prose ol  { list-style:none; padding:0; display:flex; flex-direction:column; gap:8px; counter-reset:item; }
+.prose ol li { display:flex; gap:10px; align-items:flex-start; }
+.prose ol li::before {
+  counter-increment: item;
+  content: counter(item) ".";
+  font-weight: 700; color: inherit; opacity: 0.5;
+  flex-shrink: 0; min-width: 18px;
+}
+.prose ul  { list-style:none; padding:0; display:flex; flex-direction:column; gap:6px; }
+.prose ul li { display:flex; gap:8px; align-items:flex-start; }
+.prose ul li::before { content:'→'; opacity:0.4; flex-shrink:0; }
+.prose p   { margin:0; }
+.prose strong { font-weight:700; }
+
+::-webkit-scrollbar { width:5px; }
+::-webkit-scrollbar-thumb { background:#2E3050; border-radius:99px; }

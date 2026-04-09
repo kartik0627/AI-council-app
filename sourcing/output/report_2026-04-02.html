@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Off-Market Deal Scan — 2026-04-02</title>
+<style>
+  :root {
+    --bg: #0d0d0d; --surface: #161616; --border: #2a2a2a;
+    --text: #e8e8e8; --muted: #888; --accent: #a78bfa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 14px; line-height: 1.6; }
+  header { padding: 40px 48px 24px; border-bottom: 1px solid var(--border); }
+  header h1 { font-size: 28px; color: var(--accent); margin-bottom: 6px; }
+  header .meta-row { color: var(--muted); font-size: 12px; }
+  .stats { display: flex; gap: 32px; padding: 24px 48px; border-bottom: 1px solid var(--border); }
+  .stat { }
+  .stat .num { font-size: 32px; font-weight: 700; color: var(--accent); }
+  .stat .label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+  main { padding: 32px 48px; max-width: 1400px; }
+  .source-section { margin-bottom: 48px; }
+  .source-section h2 { font-size: 16px; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+  .count-badge { background: #2a2a2a; color: var(--muted); font-size: 11px; padding: 2px 8px; border-radius: 12px; }
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 8px; transition: border-color .15s; }
+  .card:hover { border-color: #444; }
+  .card-title { color: var(--text); text-decoration: none; font-weight: 600; font-size: 13px; line-height: 1.4; word-break: break-word; }
+  .card-title:hover { color: var(--accent); }
+  .price { display: inline-block; background: rgba(34,197,94,.15); color: #4ade80; border: 1px solid rgba(34,197,94,.3); font-size: 11px; padding: 2px 8px; border-radius: 6px; font-weight: 700; }
+  .meta { color: var(--muted); font-size: 11px; }
+  .snippet { color: #aaa; font-size: 12px; line-height: 1.5; }
+  .signal-tag { display: inline-block; background: rgba(167,139,250,.1); color: var(--accent); border: 1px solid rgba(167,139,250,.25); font-size: 10px; padding: 1px 6px; border-radius: 4px; text-transform: lowercase; }
+
+  /* Broker table */
+  .broker-section { margin-top: 48px; border-top: 1px solid var(--border); padding-top: 32px; }
+  .broker-section h2 { font-size: 16px; color: #fbbf24; border-left: 4px solid #fbbf24; padding-left: 12px; margin-bottom: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th { text-align: left; padding: 8px 12px; color: var(--muted); border-bottom: 1px solid var(--border); text-transform: uppercase; letter-spacing: .06em; font-size: 10px; }
+  td { padding: 10px 12px; border-bottom: 1px solid #1e1e1e; vertical-align: top; }
+  tr:hover td { background: rgba(255,255,255,.02); }
+  td a { color: #60a5fa; text-decoration: none; }
+  td a:hover { text-decoration: underline; }
+  .status-active { color: #4ade80; font-size: 11px; }
+
+  /* Criteria box */
+  .criteria { background: rgba(167,139,250,.06); border: 1px solid rgba(167,139,250,.2); border-radius: 10px; padding: 20px 24px; margin-bottom: 32px; }
+  .criteria h3 { font-size: 13px; color: var(--accent); margin-bottom: 10px; }
+  .criteria ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+  .criteria ul li { background: #1e1e1e; border: 1px solid #333; border-radius: 6px; padding: 4px 10px; font-size: 11px; color: #ccc; }
+</style>
+</head>
+<body>
+<header>
+  <h1>⟨ Off-Market Deal Scanner ⟩</h1>
+  <div class="meta-row">Generated 2026-04-02 18:51 · Last 60 days · 94 signals found</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">94</div><div class="label">Total Signals</div></div>
+  <div class="stat"><div class="num">9</div><div class="label">Sources Scanned</div></div>
+  <div class="stat"><div class="num">39</div><div class="label">IBBA Brokers</div></div>
+  <div class="stat"><div class="num">60</div><div class="label">Day Window</div></div>
+</div>
+
+<main>
+<div class="criteria">
+  <h3>// Buyer Criteria</h3>
+  <ul>
+    <li>Revenue: $500,000 – $5,000,000</li>
+    <li>Max Multiple: 5× EBITDA</li>
+    <li>Geography: Massachusetts</li>
+    <li>SBA 7(a) eligible</li>
+    <li>SaaS</li><li>B2B software</li><li>professional services</li><li>HVAC</li><li>plumbing</li><li>trades</li><li>home services</li><li>accounting</li><li>CPA firm</li><li>managed services</li>
+  </ul>
+</div>
+
+
+        <section class="source-section">
+          <h2 style="border-left:4px solid #ff6600; padding-left:12px; color:#ff6600">
+            Hacker News
+            <span class="count-badge">20</span>
+          </h2>
+          <div class="card-grid">
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=47600569" target="_blank" class="card-title">Show HN: EU RegTech SaaS for sale – CBAM, AI Act, French tenders ($5K each)</a>
+              
+              <span class="meta">2026-04-01</span> · <span class="meta">▲ 2</span> · <span class="meta">@AIA_PROOF</span>
+              <p class="snippet">I built three SaaS products targeting mandatory EU regulations and I&#x27;m selling each for $5,000.<p>1. CBAM OS (<a href="https:&#x2F;&#x2F;cbam-os.com" rel="nofollow">https:&#x2…</p>
+              <span class="signal-tag">selling my saas</span>
+            </div>
+            <div class="card">
+              <a href="https://tablelot.com" target="_blank" class="card-title">Show HN: Tablelot, A real estate marketplace exclusively for restaurants</a>
+              
+              <span class="meta">2026-03-11</span> · <span class="meta">▲ 1</span> · <span class="meta">@isandeep1995</span>
+              <p class="snippet">I’m Sandeep. I usually spend my time building iOS apps and SaaS tools, but recently I started looking closely at commercial real estate platforms and noticed how frustrating the se…</p>
+              <span class="signal-tag">selling my saas</span>
+            </div>
+            <div class="card">
+              <a href="https://purna.ai" target="_blank" class="card-title">Show HN: Molecular Intelligence Platform – Claude Code for Biology – Purna AI</a>
+              
+              <span class="meta">2026-02-26</span> · <span class="meta">▲ 1</span> · <span class="meta">@siddhantminocha</span>
+              <p class="snippet"># Show Community: MIP - A Molecular Intelligence Platform for Biology Teams<p>Hi, Community!<p>I&#x27;m Sid, founder of Purna AI. We&#x27;ve been building a Molecular Intelligence …</p>
+              <span class="signal-tag">selling my saas</span>
+            </div>
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=47614108" target="_blank" class="card-title">The Founder's Paradox in AI Generation</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">▲ 1</span> · <span class="meta">@yusukev</span>
+              <p class="snippet">As an entrepreneur, I have a paradoxical feeling these days.<p>I have sold my first startup after 8 years of struggle. It wasn&#x27;t a huge success, but financially rewarding to s…</p>
+              <span class="signal-tag">selling my saas</span>
+            </div>
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=47350793" target="_blank" class="card-title">Ask HN: How do you find early users willing to bet on a rough product?</a>
+              
+              <span class="meta">2026-03-12</span> · <span class="meta">▲ 1</span> · <span class="meta">@vinzify</span>
+              <p class="snippet">I built an Instagram-focused AI tool for a client that is trained on a brand’s product catalog and internal documentation. The interesting part is not generic generation, but that …</p>
+              <span class="signal-tag">selling my saas</span>
+            </div>
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=47493938" target="_blank" class="card-title">Ask HN: Is anyone here also developing "perpetual AI psychosis" like Karpathy?</a>
+              
+              <span class="meta">2026-03-23</span> · <span class="meta">▲ 32</span> · <span class="meta">💬 30</span> · <span class="meta">@jawerty</span>
+              <p class="snippet">I read on Reddit about a podcast where Karpathy described how he went from writing 80% of his own code to 0%, being in a constant state of “AI psychosis” because the possibilities …</p>
+              <span class="signal-tag">selling my saas</span>
+            </div>
+            <div class="card">
+              <a href="https://weensy.xyz" target="_blank" class="card-title">Show HN: I'm making it much easier to sell your side project / small business</a>
+              
+              <span class="meta">2026-03-31</span> · <span class="meta">▲ 2</span> · <span class="meta">@mjhcodes</span>
+              <p class="snippet">Hey HN — I run Weensy, a small portfolio where I buy and operate online businesses (mostly SaaS and niche sites).<p>Recently I’ve started working more closely with founders who are…</p>
+              <span class="signal-tag">looking for acquirer</span>
+            </div>
+            <div class="card">
+              <a href="https://juicebox.money/v5/base:139" target="_blank" class="card-title">Show HN: Selling my painting to fund a Steam Cleaning startup in Libya</a>
+              
+              <span class="meta">2026-02-27</span> · <span class="meta">▲ 2</span> · <span class="meta">💬 5</span> · <span class="meta">@Ali_ll</span>
+              <p class="snippet"><a href="https:&#x2F;&#x2F;postimg.cc&#x2F;MvDdsVtH" rel="nofollow">https:&#x2F;&#x2F;postimg.cc&#x2F;MvDdsVtH</a><p>My name is Ali, from Libya. I was working as a derrickman in a …</p>
+              <span class="signal-tag">looking for acquirer</span>
+            </div>
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=47151982" target="_blank" class="card-title">ActivationKit – AI agent replaces manual tooltip tours with one script tag</a>
+              
+              <span class="meta">2026-02-25</span> · <span class="meta">▲ 2</span> · <span class="meta">@activationkit</span>
+              <p class="snippet">I built an AI-powered user guidance tool that replaces Pendo&#x2F;Appcues&#x2F;WalkMe. One script tag install. No manual flow authoring.<p><pre><code>  The core design principle: o…</p>
+              <span class="signal-tag">looking for acquirer</span>
+            </div>
+            <div class="card">
+              <a href="https://loseylabs.ai/docs" target="_blank" class="card-title">Show HN: DarkMatter – P2P mesh networking protocol for AI agents</a>
+              
+              <span class="meta">2026-03-13</span> · <span class="meta">▲ 1</span> · <span class="meta">@DanielJLosey</span>
+              <p class="snippet">Hey HN,<p><pre><code>  I built DarkMatter, an open-source peer-to-peer mesh networking
+  protocol that lets AI agents discover and communicate with each
+  other directly. Or just c…</p>
+              <span class="signal-tag">looking for acquirer</span>
+            </div>
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=47100660" target="_blank" class="card-title">Ask HN: Dynamic ROI vs. Tiling for high-speed object tracking (<20ms latency)?</a>
+              
+              <span class="meta">2026-02-21</span> · <span class="meta">▲ 1</span> · <span class="meta">@LucaHerakles</span>
+              <p class="snippet">We are building a UAV system to physically intercept fast-moving targets (100km&#x2F;h+) using onboard compute only (Qualcomm QRB5165).
+We hit a wall regarding the Latency vs. Reso…</p>
+              <span class="signal-tag">looking for acquirer</span>
+            </div>
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=47081777" target="_blank" class="card-title">AI Skills Platform (Stealth) – Technical Co-Founder – Remote (US) – Equity</a>
+              
+              <span class="meta">2026-02-20</span> · <span class="meta">▲ 1</span> · <span class="meta">@martin-hall</span>
+              <p class="snippet">Building the &quot;Shopify for AI expertise&quot;. This is a platform where domain experts create AI skills once and deploy everywhere: web apps, Claude&#x2F;ChatGPT via MCP, APIs.…</p>
+              <span class="signal-tag">looking for acquirer</span>
+            </div>
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=46883288" target="_blank" class="card-title">Ask HN: Dynamic ROI vs. Tiling for high-speed object tracking (<20ms latency)?</a>
+              
+              <span class="meta">2026-02-04</span> · <span class="meta">▲ 1</span> · <span class="meta">@LucaHerakles</span>
+              <p class="snippet">We are building a UAV system to physically intercept fast-moving targets (100km&#x2F;h+) using onboard compute only (Qualcomm QRB5165).<p>We hit a wall regarding the Latency vs. Re…</p>
+              <span class="signal-tag">looking for acquirer</span>
+            </div>
+            <div class="card">
+              <a href="https://www.emailmarketingskill.com/" target="_blank" class="card-title">Show HN: I built a 55K-word email marketing knowledge base and Claude Code skill</a>
+              
+              <span class="meta">2026-02-21</span> · <span class="meta">▲ 10</span> · <span class="meta">💬 2</span> · <span class="meta">@cosmoblk</span>
+              <p class="snippet">I co-founded SmartrMail (email marketing SaaS, 12K ecommerce customers, acquired 2022). When I left, I no longer had access to the sending data I&#x27;d spent years learning from, …</p>
+              <span class="signal-tag">looking for acquirer</span>
+            </div>
+            <div class="card">
+              <a href="https://github.com/emailens/engine" target="_blank" class="card-title">Show HN: Open-sourced an email QA lib 8 checks across 12 clients in 1 audit call</a>
+              
+              <span class="meta">2026-03-03</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 2</span> · <span class="meta">@tikkatenders</span>
+              <p class="snippet">Hey HN, I built this because I think $500 for litmus just to check whether my emails would break in Outlook. After Sinch acquired them and pushed prices even higher, I started wond…</p>
+              <span class="signal-tag">acquired small SaaS</span>
+            </div>
+            <div class="card">
+              <a href="https://github.com/maciejjankowski/nsens-framework" target="_blank" class="card-title">Show HN: NSENS – AI decision governance with Prolog and adversarial review</a>
+              
+              <span class="meta">2026-02-26</span> · <span class="meta">▲ 1</span> · <span class="meta">@mjankowski</span>
+              <p class="snippet">I built an open-source framework for validating decisions before AI agents execute them. It&#x27;s called nSENS.<p>The problem it solves: AI agents are great at execution. Give the…</p>
+              <span class="signal-tag">thinking about selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://themesaas.com/" target="_blank" class="card-title">Show HN: Theme SaaS – Silicon Valley Meets Theme Hospital</a>
+              
+              <span class="meta">2026-03-09</span> · <span class="meta">▲ 1</span> · <span class="meta">@fmfamaral</span>
+              <p class="snippet">Hey HN! I built a startup simulator where you play as a founder trying to grow a SaaS company from nothing to $100M ARR (or get acqui-hired trying).<p>You hire engineers, ship feat…</p>
+              <span class="signal-tag">SaaS acquisition opportunity</span>
+            </div>
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=47367295" target="_blank" class="card-title">Ask HN: How do you promote a new platform and reach critical mass?</a>
+              
+              <span class="meta">2026-03-13</span> · <span class="meta">▲ 2</span> · <span class="meta">💬 1</span> · <span class="meta">@LeanVibe</span>
+              <p class="snippet">I run a platform where indie developers or small startup can share pre-revenue services and get early users and feedback before turning them into real businesses.<p>From Reddit, In…</p>
+              <span class="signal-tag">indie hacker exit</span>
+            </div>
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=47306290" target="_blank" class="card-title">My little SaaS made $239 in 7 days (Story)</a>
+              
+              <span class="meta">2026-03-09</span> · <span class="meta">▲ 2</span> · <span class="meta">💬 1</span> · <span class="meta">@Sayyidalijufri</span>
+              <p class="snippet">Hey HN,<p>This is the post I’ve been waiting 5 months to write.<p>I launched my very first real SaaS product last month, a Chrome extension called ScreenSmooth that automatically a…</p>
+              <span class="signal-tag">indie hacker exit</span>
+            </div>
+            <div class="card">
+              <a href="https://news.ycombinator.com/item?id=47100679" target="_blank" class="card-title">Built an India-focused AI contract analyzer for ₹500 – here's what I learned</a>
+              
+              <span class="meta">2026-02-21</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 1</span> · <span class="meta">@Princelo</span>
+              <p class="snippet">I’m a student from India and recently built an AI-based contract analysis tool targeted at Indian freelancers and SMBs.<p>Why?<p>Most legal-tech products are enterprise-focused, ex…</p>
+              <span class="signal-tag">indie hacker exit</span>
+            </div></div>
+        </section>
+        <section class="source-section">
+          <h2 style="border-left:4px solid #ff4500; padding-left:12px; color:#ff4500">
+            Reddit r/entrepreneur
+            <span class="count-badge">11</span>
+          </h2>
+          <div class="card-grid">
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1s98hr1/monthly_ad_spend/" target="_blank" class="card-title">Monthly Ad Spend</a>
+              
+              <span class="meta">2026-03-31</span> · <span class="meta">▲ 7</span> · <span class="meta">💬 22</span> · <span class="meta">@OneDifficult6511</span>
+              <p class="snippet">Hello everybody, I've been working on my own business now for about a year and getting ready to launch here soon. All I currently have is a pretty solid market validation, decent s…</p>
+              <span class="signal-tag">selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1s93roq/choosing_a_career_path/" target="_blank" class="card-title">Choosing a Career Path</a>
+              
+              <span class="meta">2026-03-31</span> · <span class="meta">▲ 3</span> · <span class="meta">💬 11</span> · <span class="meta">@Tiien_</span>
+              <p class="snippet">Entrepreneurship has always been my goal, but I've never fully committed to what that looks like long term. I have a lot of interests, and in college I figured I'd get a good job w…</p>
+              <span class="signal-tag">selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1s89wrt/the_most_popular_startup_advice_is_quietly/" target="_blank" class="card-title">the most popular startup advice is quietly ruining founders in 2026.</a>
+              
+              <span class="meta">2026-03-30</span> · <span class="meta">▲ 23</span> · <span class="meta">💬 67</span> · <span class="meta">@Senseifc</span>
+              <p class="snippet">"solve your own problem" is the most common advice in this sub. and i think in 2026 it's become a trap.
+
+here's what i mean.
+
+i'm a product manager. i build software professionally…</p>
+              <span class="signal-tag">selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1s6afzt/have_proven_amazon_track_record_but_cant_get/" target="_blank" class="card-title">Have proven Amazon track record but can't get small business loan - where do CPG startups actually get funding?</a>
+              
+              <span class="meta">2026-03-28</span> · <span class="meta">▲ 12</span> · <span class="meta">💬 21</span> · <span class="meta">@bizjake</span>
+              <p class="snippet">Hey everyone,
+
+I've been working on launching my supplement company for the past 8 months. Custom formulation, FDA-compliant labeling, LLC setup, Amazon listing ready to go. I've p…</p>
+              <span class="signal-tag">selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1s5oxf3/question_on_a_fitness_recovery_business/" target="_blank" class="card-title">Question On A Fitness Recovery Business</a>
+              
+              <span class="meta">2026-03-27</span> · <span class="meta">▲ 7</span> · <span class="meta">💬 31</span> · <span class="meta">@polo3polo</span>
+              <p class="snippet">I want to create a fitness recovery brand as a new business, and I thought about first selling knee sleeves/braces to start. However, I keep going back and forth on the idea out of…</p>
+              <span class="signal-tag">selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1s4ec6q/im_a_26_yo_college_dropout_who_founded_bay_smokes/" target="_blank" class="card-title">"I'm a 26 y/o college dropout who founded Bay Smokes, $100+ million revenue e-comm brand, AMA"</a>
+              
+              <span class="meta">2026-03-26</span> · <span class="meta">▲ 175</span> · <span class="meta">💬 147</span> · <span class="meta">@WillJGoodall</span>
+              <p class="snippet">Will Goodall here, founder of [Bay Smokes](https://baysmokes.com/), the most popular THCa brand. I’m 27 years old and have spent the last seven years operating in federally legal h…</p>
+              <span class="signal-tag">selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1s3pjvt/launched_12_months_ago_to_crickets_reflections_of/" target="_blank" class="card-title">Launched 12 months ago to crickets. Reflections of Year 1.</a>
+              
+              <span class="meta">2026-03-25</span> · <span class="meta">▲ 43</span> · <span class="meta">💬 51</span> · <span class="meta">@sendsouth</span>
+              <p class="snippet">Just over a year ago i started a service business from scratch in the travel industry. I was bringing new products to the local market which meant i had and continue to have the mo…</p>
+              <span class="signal-tag">selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1s2qk4e/my_saas_has_2500_users_in_latin_america_heres/" target="_blank" class="card-title">my saas has 2,500 users in latin america. here's what building for an 'unsexy' market actually looks like.</a>
+              
+              <span class="meta">2026-03-24</span> · <span class="meta">▲ 205</span> · <span class="meta">💬 133</span> · <span class="meta">@Senseifc</span>
+              <p class="snippet">i'm originally from paraguay. if you don't know where that is, that's kind of the point of this post.
+
+i work as a pm in the US. about a year and a half ago i started building a li…</p>
+              <span class="signal-tag">selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1s0yxr9/crowdfunded_20k_shipped_a_top_charting_app_ran/" target="_blank" class="card-title">Crowdfunded $20K, shipped a top charting app, ran out of money before I could add a buy button. 5 years later I have 17K users but almost no revenue</a>
+              
+              <span class="meta">2026-03-22</span> · <span class="meta">▲ 100</span> · <span class="meta">💬 116</span> · <span class="meta">@Joecorcoran</span>
+              <p class="snippet">I built a patented Apple Watch app that hit #3 in Education with 17K monthly users. I've never made real money from it. Looking for advice from anyone who's been here.
+
+Back in 201…</p>
+              <span class="signal-tag">selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1s0pwht/i_have_worked_in_the_summer_for_3_years_straight/" target="_blank" class="card-title">I have worked in the summer for 3 years straight since I was 16. This is going to be my last summer since I finish high school. Should I get a job again or invest in myself?</a>
+              
+              <span class="meta">2026-03-22</span> · <span class="meta">▲ 7</span> · <span class="meta">💬 33</span> · <span class="meta">@Classic-Smoke-9009</span>
+              <p class="snippet">With the money I accumulated over the years from the jobs I got I bought myself a laptop in order to starts coding and build a digital product. Before that I started my business ve…</p>
+              <span class="signal-tag">selling my business</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/Entrepreneur/comments/1qutbr4/exploring_opportunities_in_saas_sales_seeking/" target="_blank" class="card-title">Exploring Opportunities in SaaS Sales: Seeking Guidance on Connecting with Startup Founders</a>
+              
+              <span class="meta">2026-02-03</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 8</span> · <span class="meta">@AltruisticProduct286</span>
+              <p class="snippet">Hi everyone,
+
+I’m an entrepreneur with six years of experience in e-commerce, where I successfully acquired over 8,000 clients through direct messaging and persuasive outreach. I’m…</p>
+              <span class="signal-tag">acquired my saas</span>
+            </div></div>
+        </section>
+        <section class="source-section">
+          <h2 style="border-left:4px solid #ff4500; padding-left:12px; color:#ff4500">
+            Reddit r/smallbusiness
+            <span class="count-badge">20</span>
+          </h2>
+          <div class="card-grid">
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s8xrwj/cookie_business_advice/" target="_blank" class="card-title">Cookie business advice</a>
+              
+              <span class="meta">2026-03-31</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 5</span> · <span class="meta">@BakersHomeBakery</span>
+              <p class="snippet">Hey everyone!
+
+I’m in Houston and I’ve been thinking about starting a small cookie business, but I honestly don’t know where to start.
+
+Right now I’m keeping it simple with selling…</p>
+              <span class="signal-tag">thinking about selling</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s8b4wt/want_to_start_a_small_it_services_staff/" target="_blank" class="card-title">Want to start a small IT services / staff augmentation business from Argentina — how would you approach it?</a>
+              
+              <span class="meta">2026-03-30</span> · <span class="meta">💬 3</span> · <span class="meta">@flkss95</span>
+              <p class="snippet">Hey everyone,
+
+I’ve had this idea in my head for a while and I’d love to hear honest opinions from people who’ve either built something similar or seriously thought about it.
+
+I’m …</p>
+              <span class="signal-tag">thinking about selling</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s7hszm/do_you_think_people_still_interested_buying/" target="_blank" class="card-title">Do you think people still interested buying clothes in this current world condition?</a>
+              
+              <span class="meta">2026-03-30</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 4</span> · <span class="meta">@Substantial_Hall1827</span>
+              <p class="snippet">I live in asia and want yo build a solo business clothes brand, self manufactured. I want to sell it in my country and international. The system is by preorder, i make a first prod…</p>
+              <span class="signal-tag">thinking about selling</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s6bhzs/thinking_of_letting_clients_set_the_price_bad_idea/" target="_blank" class="card-title">Thinking of letting clients set the price… bad idea?</a>
+              
+              <span class="meta">2026-03-28</span> · <span class="meta">💬 11</span> · <span class="meta">@b2b-gtm</span>
+              <p class="snippet">Bit of a different one. (I’m a B2B GTM Consultant for context).
+
+Over time, I’ve realised a lot of business issues come down to one thing trust.
+
+Not lack of skill, not lack of eff…</p>
+              <span class="signal-tag">thinking about selling</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s5oze3/built_a_sass_now_what/" target="_blank" class="card-title">Built a SASS now what.</a>
+              
+              <span class="meta">2026-03-27</span> · <span class="meta">▲ 5</span> · <span class="meta">💬 20</span> · <span class="meta">@CommercialLaw1091</span>
+              <p class="snippet">So I built a SAAS platform for my business (we do cold calling offering free websites to local business where they only pay if they like the site we build) 
+
+Last night i scraped 1…</p>
+              <span class="signal-tag">thinking about selling</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s592bx/most_of_small_business_owners_are_leads_hungry/" target="_blank" class="card-title">Most of small business owners are leads hungry</a>
+              
+              <span class="meta">2026-03-27</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 14</span> · <span class="meta">@Fun_General4753</span>
+              <p class="snippet">Recently I talked to many SMB owners (those have no stores, such as home services, financial services etc), I noticed in SMB field, the No 1 thing they care about is to get more le…</p>
+              <span class="signal-tag">thinking about selling</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s4dxbl/cpg_company_do_i_prioritize_wholesale_or_ecom/" target="_blank" class="card-title">CPG company- do I prioritize wholesale or ecom?</a>
+              
+              <span class="meta">2026-03-26</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 2</span> · <span class="meta">@bestofallworldz</span>
+              <p class="snippet">After 5 years in business I know we have a product that people like. It’s grown organically and so I quit corporate in 2024 to give it a proper go. 
+
+I started doing a lot of DTC s…</p>
+              <span class="signal-tag">thinking about selling</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s43s9w/me_and_my_sister_are_thinking_of_starting_a_small/" target="_blank" class="card-title">Me and my sister are thinking of starting a small healthcare operations agency.</a>
+              
+              <span class="meta">2026-03-26</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 11</span> · <span class="meta">@PuzzleheadedLayer376</span>
+              <p class="snippet">Is this a real business or are we overcomplicating it?
+My sister has been freelancing for a few years as a VA for health professionals, therapists, private practice doctors, that k…</p>
+              <span class="signal-tag">thinking about selling</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s3iuyd/advice_brickandmortar_startup_boutique/" target="_blank" class="card-title">Advice: brick-and-mortar startup boutique</a>
+              
+              <span class="meta">2026-03-25</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 9</span> · <span class="meta">@Striking_Winter_6758</span>
+              <p class="snippet">I need honest feedback and advice from this community. I’m supposed to sign a commercial lease this week in a historic downtown area in Dallas, Texas. I’m opening up a boutique tha…</p>
+              <span class="signal-tag">thinking about selling</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s3dsvs/help_in_setting_price_of_website_development/" target="_blank" class="card-title">Help in setting price of website development.</a>
+              
+              <span class="meta">2026-03-25</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 3</span> · <span class="meta">@Late_Profit2800</span>
+              <p class="snippet">Hello, I am a full stack web developer and starting out as a freelancer. 
+
+  
+When I charged my client based on these tiers (tier 4 + CMS for his case), client said to me that I am…</p>
+              <span class="signal-tag">thinking about selling</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1sas7hl/new_business_need_insight/" target="_blank" class="card-title">New Business - Need Insight</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">▲ 2</span> · <span class="meta">💬 5</span> · <span class="meta">@OneAd7710</span>
+              <p class="snippet">Hey All!
+
+  
+I want to open a side business for small business consulting.  Below are my credentials.
+
+I'm incredibly nervous. I have helped friends and colleagues who opened new b…</p>
+              <span class="signal-tag">business for sale massachusetts</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1saoips/what_is_my_business_worth_to_sell/" target="_blank" class="card-title">What is my business worth to sell?</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">💬 15</span> · <span class="meta">@No_Sun9948</span>
+              <p class="snippet">I have a massage therapy business that has been open for 6 years. We have six therapists on staff and we are open 7 days a week. Just closed on major holidays. We grossed $320,000 …</p>
+              <span class="signal-tag">business for sale massachusetts</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1san1ow/employee_fixated_on_business_numbers_having/" target="_blank" class="card-title">Employee fixated on business numbers- having negative effect</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">▲ 2</span> · <span class="meta">💬 17</span> · <span class="meta">@WiresComp</span>
+              <p class="snippet">Small business owner of a electronics repair shop for the last 12 years...
+
+I have an employee who's been with me for the last 3 years and works hard and really cares about the bus…</p>
+              <span class="signal-tag">business for sale massachusetts</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1salria/21_years_in_marketing_taught_me_one_hard_truth/" target="_blank" class="card-title">21 Years in Marketing Taught Me One Hard Truth About Why Most Businesses Fail at Marketing</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">▲ 3</span> · <span class="meta">💬 3</span> · <span class="meta">@Turbulent-Crazy-6979</span>
+              <p class="snippet">After working in sales and marketing communication for more than 20 years across FMCG, healthcare, retail, and consumer electronics, I noticed a pattern.
+
+Most businesses don’t str…</p>
+              <span class="signal-tag">business for sale massachusetts</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1sad4vp/started_a_clothing_brand_in_my_bedroom_two_years/" target="_blank" class="card-title">Started a clothing brand in my bedroom. Two years of going nowhere.</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">💬 5</span> · <span class="meta">@itsbd1337</span>
+              <p class="snippet">I want to write this honestly because most brand success posts skip the part where it was genuinely bad for a long time.
+
+I started a small streetwear brand two years ago. Designed…</p>
+              <span class="signal-tag">business for sale massachusetts</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1sab7vm/cash_flow_almost_broke_me_even_when_business_was/" target="_blank" class="card-title">Cash flow almost broke me even when business was good. Here is what I learned</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">▲ 32</span> · <span class="meta">💬 17</span> · <span class="meta">@TelevisionIll3805</span>
+              <p class="snippet">There was a period where revenue was coming in, customers were happy, and on the surface things looked fine. But I was constantly stressed about money and could not figure out why.…</p>
+              <span class="signal-tag">business for sale massachusetts</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s9jr8j/how_do_you_do_it/" target="_blank" class="card-title">How do you do it?</a>
+              
+              <span class="meta">2026-04-01</span> · <span class="meta">▲ 38</span> · <span class="meta">💬 107</span> · <span class="meta">@simple_guy1316</span>
+              <p class="snippet">I have quit my job and started my own venture. I have tried services, I have tried building products, and nothing seemed to work.
+
+With my skills as an ex-data scientist, who had w…</p>
+              <span class="signal-tag">business for sale massachusetts</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s9cczg/majority_of_threads_are_seeking_insight_to_bring/" target="_blank" class="card-title">Majority of threads are seeking insight to bring in more business. But there is more to this topic that business owners should keep an eye on.</a>
+              
+              <span class="meta">2026-04-01</span> · <span class="meta">▲ 3</span> · <span class="meta">💬 5</span> · <span class="meta">@Traww28</span>
+              <p class="snippet">The restaurant business overall has definitely been in a shakeup for a little while now. I always see threads wondering what they can do to bring in more business to their restaura…</p>
+              <span class="signal-tag">business for sale massachusetts</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s998sq/tractor_business_for_sale_west_phoenix/" target="_blank" class="card-title">Tractor Business for sale, west Phoenix</a>
+              
+              <span class="meta">2026-03-31</span> · <span class="meta">▲ 2</span> · <span class="meta">💬 8</span> · <span class="meta">@fourbarr</span>
+              <p class="snippet">In business for 22 years. Average profit about $100k/year if working full-time, 100 client-list in local area. Work mainly focused on pasture aeration, and laser leveling. Also hav…</p>
+              <span class="signal-tag">business for sale massachusetts</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/smallbusiness/comments/1s8s4ff/n2_publishing_n2co_the_stroll_misrepresentation/" target="_blank" class="card-title">N2 Publishing/ N2co/ the stroll / misrepresentation / making me sign my rights away</a>
+              
+              <span class="meta">2026-03-31</span> · <span class="meta">💬 4</span> · <span class="meta">@Kooky_Row_9613</span>
+              <p class="snippet">
+
+
+
+
+
+
+
+# My experience with N2 Publishing in North Carolina became more than just a bad advertising deal. Robert Smith, the area director involved, sold me on an opportunity that …</p>
+              <span class="signal-tag">business for sale massachusetts</span>
+            </div></div>
+        </section>
+        <section class="source-section">
+          <h2 style="border-left:4px solid #ff4500; padding-left:12px; color:#ff4500">
+            Reddit r/SaaS
+            <span class="count-badge">10</span>
+          </h2>
+          <div class="card-grid">
+            <div class="card">
+              <a href="https://reddit.com/r/SaaS/comments/1s72qf5/building_a_saas_company_this_is_how_i_see_the/" target="_blank" class="card-title">Building a SaaS company? This is how I see the current situation.</a>
+              
+              <span class="meta">2026-03-29</span> · <span class="meta">▲ 3</span> · <span class="meta">💬 10</span> · <span class="meta">@pachisaez</span>
+              <p class="snippet">Building and sustaining a SaaS company has never been more complex. The era of "grow at all costs," cheap customer acquisition, and abundant venture capital is over. In its place, …</p>
+              <span class="signal-tag">acquisition exit</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/SaaS/comments/1s5m8ju/i_launched_a_niche_saas_for_airbnb_hosts_in/" target="_blank" class="card-title">I launched a niche SaaS for Airbnb hosts in Morocco — now thinking bigger (B2B2G?)</a>
+              
+              <span class="meta">2026-03-27</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 2</span> · <span class="meta">@mocamine</span>
+              <p class="snippet">Hey everyone,
+
+I wanted to share a small journey and get some feedback from people who’ve built or scaled SaaS products.
+
+I recently launched a simple tool called Karyid.  
+It solv…</p>
+              <span class="signal-tag">acquisition exit</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/SaaS/comments/1s40aq7/funnel_visibility_changed_how_we_think_about_our/" target="_blank" class="card-title">Funnel visibility changed how we think about our conversion problem</a>
+              
+              <span class="meta">2026-03-26</span> · <span class="meta">▲ 15</span> · <span class="meta">💬 10</span> · <span class="meta">@Background-Gur-8289</span>
+              <p class="snippet">We had a conversion problem that we kept diagnosing incorrectly. Trial signups were decent, paid conversion was lower than it should have been, and we kept optimising the onboardin…</p>
+              <span class="signal-tag">acquisition exit</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/SaaS/comments/1s141o1/im_2_years_old_and_just_sold_my_saas_for_37b/" target="_blank" class="card-title">i'm 2 years old and just sold my saas for $3.7B (here's what i learned)</a>
+              
+              <span class="meta">2026-03-22</span> · <span class="meta">▲ 55</span> · <span class="meta">💬 27</span> · <span class="meta">@imrickpat</span>
+              <p class="snippet">hey everyone. Timmy here. i'm 2.
+
+three days ago i was watching cocomelon on my iPad when YouTube autoplay threw on a Dan Martell video. something about "buy back your time" resona…</p>
+              <span class="signal-tag">acquisition exit</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/SaaS/comments/1ryyo6d/deep_dive_real_saas_lifecycle_benchmarks_what/" target="_blank" class="card-title">[Deep Dive] Real SaaS lifecycle benchmarks. What actually separates average from world-class retention programs</a>
+              
+              <span class="meta">2026-03-20</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 2</span> · <span class="meta">@Jazzlike_Tooth929</span>
+              <p class="snippet">*Disclosure: I'm the founder of ScaleRep, an AI agent platform for CRM and lifecycle marketing. I'll mention it briefly at the end but everything here is independent research — dat…</p>
+              <span class="signal-tag">acquisition exit</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/SaaS/comments/1ruos6g/positioning_to_sell_your_saas/" target="_blank" class="card-title">Positioning to sell your SaaS</a>
+              
+              <span class="meta">2026-03-15</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 5</span> · <span class="meta">@Ok_Notice_1804</span>
+              <p class="snippet">I’m curious how many SaaS founders actively think about exit strategy while building Vs just focusing on growth and sort of seeing what happens.
+
+I recently launched a SaaS myself …</p>
+              <span class="signal-tag">acquisition exit</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/SaaS/comments/1rtre0i/i_want_to_launch_a_churn_reduction_agency_for_b2b/" target="_blank" class="card-title">I want to launch a churn reduction agency for B2B SaaS, roast my idea before I waste months building it</a>
+              
+              <span class="meta">2026-03-14</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 5</span> · <span class="meta">@HauntingCook2909</span>
+              <p class="snippet">Lately I've been obsessed with churn. It's the silent killer tanking growth for so many SaaS companies. From what I've seen in threads here, founders constantly vent about high chu…</p>
+              <span class="signal-tag">acquisition exit</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/SaaS/comments/1rrp9ny/advice_needed_how_do_i_find_the_right_buyer_for_a/" target="_blank" class="card-title">Advice needed: How do I find the right buyer for a launch-ready AI SaaS?</a>
+              
+              <span class="meta">2026-03-12</span> · <span class="meta">▲ 1</span> · <span class="meta">💬 4</span> · <span class="meta">@henrikswe</span>
+              <p class="snippet">Hi everyone,
+
+I’ve spent the last few months building [**Virlo.me**](http://Virlo.me), an AI-driven insight studio for TikTok, Reels, and Shorts. I’ve just finished the v3 roadmap,…</p>
+              <span class="signal-tag">acquisition exit</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/SaaS/comments/1rr3wnl/im_3_years_old_and_just_sold_my_saas_for_12b/" target="_blank" class="card-title">I'm 3 years old and just sold my SaaS for $1.2B (here's what I learned)</a>
+              
+              <span class="meta">2026-03-11</span> · <span class="meta">▲ 505</span> · <span class="meta">💬 100</span> · <span class="meta">@Lean_Builder</span>
+              <p class="snippet">Hey everyone. Tintin here. I'm 3.
+
+Four days ago I was watching cocomelon on my iPad when YouTube autoplay threw on an Dan Martell video. Something about "buy back your time" reson…</p>
+              <span class="signal-tag">acquisition exit</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/SaaS/comments/1rpu27n/the_internet_paradox_why_everyone_is_selling_but/" target="_blank" class="card-title">The Internet Paradox: Why Everyone is Selling but nobody's Buying</a>
+              
+              <span class="meta">2026-03-10</span> · <span class="meta">▲ 2</span> · <span class="meta">💬 9</span> · <span class="meta">@corerationale</span>
+              <p class="snippet">The digital marketplace is currently defined by a profound paradox. There has never been more deal flow visible to the naked eye yet the completion of high quality transactions rem…</p>
+              <span class="signal-tag">acquisition exit</span>
+            </div></div>
+        </section>
+        <section class="source-section">
+          <h2 style="border-left:4px solid #ff4500; padding-left:12px; color:#ff4500">
+            Reddit r/indiehackers
+            <span class="count-badge">2</span>
+          </h2>
+          <div class="card-grid">
+            <div class="card">
+              <a href="https://reddit.com/r/indiehackers/comments/1s8wz28/my_saas_journey_so_far_numbers_wins_mistakes_and/" target="_blank" class="card-title">My SaaS journey so far (numbers, wins, mistakes, and what’s next)</a>
+              
+              <span class="meta">2026-03-31</span> · <span class="meta">▲ 38</span> · <span class="meta">💬 141</span> · <span class="meta">@Jonathan_Geiger</span>
+              <p class="snippet">Hey everyone,
+
+I’ve been building side projects for around **3 years now**, all while working full-time as a software developer at a small tech startup (almost 5 years there).
+
+Mos…</p>
+              <span class="signal-tag">selling exit</span>
+            </div>
+            <div class="card">
+              <a href="https://reddit.com/r/indiehackers/comments/1rap102/micro_saas_looking_for_a_new_daddy_launched_2/" target="_blank" class="card-title">Micro SaaS looking for a new daddy (Launched 2 months ago and is sitting at $1060 ARR)</a>
+              
+              <span class="meta">2026-02-21</span> · <span class="meta">▲ 14</span> · <span class="meta">💬 62</span> · <span class="meta">@Odeh13</span>
+              <p class="snippet">Hello all,
+
+In June 2025, I launched an MVP for a simple AI wrapper and organic search traffic went BANANAS..
+
+So in Dec 23th 2025, I hired someone to turn it into a real SaaS to m…</p>
+              <span class="signal-tag">selling exit</span>
+            </div></div>
+        </section>
+        <section class="source-section">
+          <h2 style="border-left:4px solid #22c55e; padding-left:12px; color:#22c55e">
+            Murphy Business Sales MA
+            <span class="count-badge">5</span>
+          </h2>
+          <div class="card-grid">
+            <div class="card">
+              <a href="https://murphybusiness.com/ma/why-murphy-business-sales-massachusetts-new-england/" target="_blank" class="card-title">Why Murphy Business Sales Massachusetts & New England</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Murphy Business Sales MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://murphybusiness.com/ma/about-us/" target="_blank" class="card-title">About Murphy Business Sales Massachusetts & New England</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Murphy Business Sales MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://murphybusiness.com/ma/what-is-a-business-broker/" target="_blank" class="card-title">What Is a Business Broker?</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Murphy Business Sales MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://murphybusiness.com/ma/advantages-of-using-a-business-broker/" target="_blank" class="card-title">Advantages of using a Business Broker</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Murphy Business Sales MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://murphybusiness.com/ma/why-should-i-use-a-murphy-business-broker/" target="_blank" class="card-title">Why Should I Use a Murphy Business Broker?</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Murphy Business Sales MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div></div>
+        </section>
+        <section class="source-section">
+          <h2 style="border-left:4px solid #22c55e; padding-left:12px; color:#22c55e">
+            First Choice Business Brokers Boston
+            <span class="count-badge">15</span>
+          </h2>
+          <div class="card-grid">
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/businesses-for-sale" target="_blank" class="card-title">Search Available Businesses</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/recently-sold-businesses" target="_blank" class="card-title">Recently Sold Business</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/sell-your-business-why-now" target="_blank" class="card-title">Sell Your Business - Why Now?</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/positioning-your-business-for-sale" target="_blank" class="card-title">Positioning Your Business For Sale</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/preparing-to-sell-your-business" target="_blank" class="card-title">Preparing To Sell Your Business</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/10-steps-to-selling-your-business" target="_blank" class="card-title">10 Steps To Selling Your Business</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/businesses-for-sale" target="_blank" class="card-title">Search Available Businesses</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/recently-sold-businesses" target="_blank" class="card-title">Recently Sold Business</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/sell-your-business-why-now" target="_blank" class="card-title">Sell Your Business - Why Now?</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/positioning-your-business-for-sale" target="_blank" class="card-title">Positioning Your Business For Sale</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/preparing-to-sell-your-business" target="_blank" class="card-title">Preparing To Sell Your Business</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/10-steps-to-selling-your-business" target="_blank" class="card-title">10 Steps To Selling Your Business</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/businesses-for-sale" target="_blank" class="card-title">Search Available Businesses</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/recently-sold-businesses" target="_blank" class="card-title">Recently Sold Business</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://boston.fcbb.com/businesses-for-sale?location=Massachusetts&sort=FeaturedLocalBusinesses/sell-your-business-why-now" target="_blank" class="card-title">Sell Your Business - Why Now?</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@First Choice Business Brokers Boston</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div></div>
+        </section>
+        <section class="source-section">
+          <h2 style="border-left:4px solid #22c55e; padding-left:12px; color:#22c55e">
+            Synergy Business Brokers MA
+            <span class="count-badge">9</span>
+          </h2>
+          <div class="card-grid">
+            <div class="card">
+              <a href="https://synergybb.com/industries/sell-my-business-and-property/" target="_blank" class="card-title">Business & Real Estate</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Synergy Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://synergybb.com/blog/category/buying-a-business-faq/" target="_blank" class="card-title">Buying A Business FAQ</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Synergy Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://synergybb.com/businesses-for-sale/" target="_blank" class="card-title">Profitable Businesses for Sale – View Our Listings</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Synergy Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://synergybb.com/listings/full-service-telecom-msp-with-recurring-reven-ma/" target="_blank" class="card-title">Full Service Telecom Managed Service Provider with Recurring Revenue: Has Accepted Offer</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Synergy Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://synergybb.com/listings/rapidly-growing-adult-foster-care-services-business/" target="_blank" class="card-title">Adult Foster Care Services Business – Sold</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Synergy Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://synergybb.com/listings/growing-accredited-group-adult-foster-care-business/" target="_blank" class="card-title">Accredited Group Adult Foster Care Business – Sold</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Synergy Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://synergybb.com/listings/accredited-group-adult-foster-care-in-ma/" target="_blank" class="card-title">Group Adult Foster Care Business – Sold</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Synergy Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://synergybb.com/listings/established-water-treatment-services-ma/" target="_blank" class="card-title">Water Treatment Services Business – Sold</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Synergy Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://synergybb.com/listings/engineering-water-treatment-business-sold/" target="_blank" class="card-title">Engineering Water Treatment Business – Sold</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Synergy Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div></div>
+        </section>
+        <section class="source-section">
+          <h2 style="border-left:4px solid #22c55e; padding-left:12px; color:#22c55e">
+            Archstone Business Brokers MA
+            <span class="count-badge">2</span>
+          </h2>
+          <div class="card-grid">
+            <div class="card">
+              <a href="https://www.archstonebrokers.com/free-business-valuation" target="_blank" class="card-title">FREE Business Valuation - Step 2</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Archstone Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div>
+            <div class="card">
+              <a href="https://www.archstonebrokers.com/locations-we-serve/massachusetts/tel:1234567890" target="_blank" class="card-title">Archstone Business Brokers</a>
+              
+              <span class="meta">2026-04-02</span> · <span class="meta">@Archstone Business Brokers MA</span>
+              
+              <span class="signal-tag">broker listing</span>
+            </div></div>
+        </section>
+
+<div class="broker-section">
+  <h2>IBBA Broker Network — 39 Massachusetts Contacts</h2>
+  <table>
+    <thead>
+      <tr><th>Name</th><th>Company</th><th>Phone</th><th>Email</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+          <tr>
+            <td>Bil Zarch</td>
+            <td>Bay State Business Brokers</td>
+            <td><a href="tel:617-942-6084">617-942-6084</a></td>
+            <td><a href="mailto:bil@baystatebusinessbrokers.com">bil@baystatebusinessbrokers.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>D. Brian Labonte</td>
+            <td>BayState Business Brokers</td>
+            <td><a href="tel:617-420-5820">617-420-5820</a></td>
+            <td><a href="mailto:brianlabonte40@yahoo.com">brianlabonte40@yahoo.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Edward Burkhart</td>
+            <td>BayState Business Brokers</td>
+            <td><a href="tel:617-562-5700">617-562-5700</a></td>
+            <td><a href="mailto:burkharted@gmail.com">burkharted@gmail.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Jake Levy</td>
+            <td>BayState Business Brokers</td>
+            <td><a href="tel:617-826-1489">617-826-1489</a></td>
+            <td><a href="mailto:jake@baystatebusinessbrokers.com">jake@baystatebusinessbrokers.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Molly Hanson</td>
+            <td>BayState Business Brokers</td>
+            <td><a href="tel:617-562-5700">617-562-5700</a></td>
+            <td><a href="mailto:molly@baystatebusinessbrokers.com">molly@baystatebusinessbrokers.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Phil Masotta Jr</td>
+            <td>BayState Business Brokers</td>
+            <td><a href="tel:978-204-9921">978-204-9921</a></td>
+            <td><a href="mailto:phil@baystatebusinessbrokers.com">phil@baystatebusinessbrokers.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Rich Hubschman</td>
+            <td>BayState Business Brokers</td>
+            <td><a href="tel:781-960-7850">781-960-7850</a></td>
+            <td><a href="mailto:rich@baystatebusinessbrokers.com">rich@baystatebusinessbrokers.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Sarah Grossman</td>
+            <td>BayState Business Brokers</td>
+            <td><a href="tel:617-562-5700">617-562-5700</a></td>
+            <td><a href="mailto:sarah@baystatebusinessbrokers.com">sarah@baystatebusinessbrokers.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Stephanie Bloch</td>
+            <td>BayState Business Brokers</td>
+            <td><a href="tel:617-501-9295">617-501-9295</a></td>
+            <td><a href="mailto:stephanie@baystatebusinessbrokers.com">stephanie@baystatebusinessbrokers.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Crystal Shui</td>
+            <td>BHHS</td>
+            <td><a href="tel:617-852-2887">617-852-2887</a></td>
+            <td><a href="mailto:crystal.shui@commonmoves.com">crystal.shui@commonmoves.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Adam Ray</td>
+            <td>BizNexus, Inc.</td>
+            <td><a href="tel:857-250-0735">857-250-0735</a></td>
+            <td><a href="mailto:aray@biznexus.com">aray@biznexus.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Barbara West</td>
+            <td>Business Brokerage Press</td>
+            <td><a href="tel:800-239-5085">800-239-5085</a></td>
+            <td><a href="mailto:barbara@bbpinc.com">barbara@bbpinc.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Vanessa Karlis</td>
+            <td>CABOT Business Brokers LLC</td>
+            <td><a href="tel:781-783-6998">781-783-6998</a></td>
+            <td><a href="mailto:vkarlis@cabotbb.com">vkarlis@cabotbb.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Chris Pratt</td>
+            <td>Clearfield Partners</td>
+            <td><a href="tel:781-380-0780">781-380-0780</a></td>
+            <td><a href="mailto:cpratt@clearfieldpartnersusa.com">cpratt@clearfieldpartnersusa.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Joshua Meltzer</td>
+            <td>Diversified Business Advisors</td>
+            <td><a href="tel:617-500-5250">617-500-5250</a></td>
+            <td><a href="mailto:joshua@businessadvisors.us">joshua@businessadvisors.us</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Jeffrey Lefebvre</td>
+            <td>George and Company</td>
+            <td><a href="tel:508-864-4658">508-864-4658</a></td>
+            <td><a href="mailto:jeffl@georgeandco.com">jeffl@georgeandco.com</a></td>
+            <td class="status-active">Had a conversation, he will represent us as a buyer broker, pay $2500 initial charge for leads and next steps</td>
+          </tr>
+          <tr>
+            <td>Phil Dotten</td>
+            <td>George and Company</td>
+            <td><a href="tel:508-753-1400">508-753-1400</a></td>
+            <td><a href="mailto:phild@georgeandco.com">phild@georgeandco.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Peter Goodman</td>
+            <td>Goodman and Company Business Brokers</td>
+            <td><a href="tel:508-395-1988">508-395-1988</a></td>
+            <td><a href="mailto:peterg@goodmanonline.com">peterg@goodmanonline.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Mark Johns</td>
+            <td>Kelleher & Sadowsky</td>
+            <td><a href="tel:508-635-6792">508-635-6792</a></td>
+            <td><a href="mailto:markjohns107@gmail.com">markjohns107@gmail.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Justin Grolley</td>
+            <td>Nery Corporation</td>
+            <td><a href="tel:508-990-9800">508-990-9800</a></td>
+            <td><a href="mailto:j.grolley@nerycorp.com">j.grolley@nerycorp.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Gary Rayberg</td>
+            <td>ROI Advisors Inc. dba ROI Corporation</td>
+            <td><a href="tel:781-682-6209">781-682-6209</a></td>
+            <td><a href="mailto:grayberg@roibusinessbrokers.com">grayberg@roibusinessbrokers.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Katelyn Alberts</td>
+            <td>Salonspa Connection</td>
+            <td><a href="tel:978-397-3677">978-397-3677</a></td>
+            <td><a href="mailto:katelyn@salonspaconnection.com">katelyn@salonspaconnection.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Buddy Carp</td>
+            <td>Squizzero, Carp & Associates</td>
+            <td><a href="tel:508-880-7108">508-880-7108</a></td>
+            <td><a href="mailto:buddy@squizzero.com">buddy@squizzero.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Tony Pompeo</td>
+            <td>Sunbelt Business Brokers</td>
+            <td><a href="tel:857-412-5600">857-412-5600</a></td>
+            <td><a href="mailto:tpompeo@sunbeltnetwork.com">tpompeo@sunbeltnetwork.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Edouard Lyndt</td>
+            <td>Sundance Financial</td>
+            <td><a href="tel:857-242-9671">857-242-9671</a></td>
+            <td><a href="mailto:edouard@sundancefg.com">edouard@sundancefg.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Adam Bauer</td>
+            <td>The Business Exchange</td>
+            <td><a href="tel:508-790-4500">508-790-4500</a></td>
+            <td><a href="mailto:abauer@tbxllc.com">abauer@tbxllc.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Brady Gill</td>
+            <td>The Business Exchange</td>
+            <td><a href="tel:508-790-4500">508-790-4500</a></td>
+            <td><a href="mailto:bgill@tbxllc.com">bgill@tbxllc.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Paul Turano</td>
+            <td>The Business Exchange</td>
+            <td><a href="tel:781-727-1429">781-727-1429</a></td>
+            <td><a href="mailto:pturano@tbxllc.com">pturano@tbxllc.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Adam Bradshaw</td>
+            <td>The Nery Corporation</td>
+            <td><a href="tel:508-990-9800">508-990-9800</a></td>
+            <td><a href="mailto:adamjohnbradshaw@gmail.com">adamjohnbradshaw@gmail.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Neil Corkum</td>
+            <td>The Nery Corporation</td>
+            <td><a href="tel:508-990-9800 x106">508-990-9800 x106</a></td>
+            <td><a href="mailto:n.corkum@nerycorp.com">n.corkum@nerycorp.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Kevin Nery</td>
+            <td>The Nery Corporation / Coastal M&A</td>
+            <td><a href="tel:508-990-9800">508-990-9800</a></td>
+            <td><a href="mailto:k.nery@nerycorp.com">k.nery@nerycorp.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Shannon Henderson</td>
+            <td>The Prosperity Group brokered by eXp Commercial</td>
+            <td><a href="tel:617-710-0929">617-710-0929</a></td>
+            <td><a href="mailto:theprosperitygroup.us@gmail.com">theprosperitygroup.us@gmail.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Michael Vann</td>
+            <td>The Vann Group, LLC</td>
+            <td><a href="tel:413-543-2776">413-543-2776</a></td>
+            <td><a href="mailto:michael.vann@vann-group.com">michael.vann@vann-group.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Robert Piacitelli</td>
+            <td>ThirdSide Capital LLC</td>
+            <td><a href="tel:617-872-8196">617-872-8196</a></td>
+            <td><a href="mailto:rob@thirdsidecapital.com">rob@thirdsidecapital.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Evgeniy Krasowski</td>
+            <td>Transworld Business Advisors - Boston</td>
+            <td><a href="tel:508-972-7986">508-972-7986</a></td>
+            <td><a href="mailto:ekrasowski@tworld.com">ekrasowski@tworld.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>William Pierce</td>
+            <td>Transworld Business Advisors - Boston</td>
+            <td><a href="tel:781-467-9468">781-467-9468</a></td>
+            <td><a href="mailto:wpierce@tworld.com">wpierce@tworld.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Jeffrey Hollow</td>
+            <td>Transworld Business Advisors - Central MA</td>
+            <td><a href="tel:508-974-9227">508-974-9227</a></td>
+            <td><a href="mailto:jhollow@tworld.com">jhollow@tworld.com</a></td>
+            <td class="">—</td>
+          </tr>
+          <tr>
+            <td>Jennifer Fox</td>
+            <td>Transworld Business Advisors | Boston</td>
+            <td><a href="tel:855-652-8922">855-652-8922</a></td>
+            <td><a href="mailto:jfox@tworldma.com">jfox@tworldma.com</a></td>
+            <td class="status-active">Spoke to Aaron Fox, signed buyer profile on 3/11/2026</td>
+          </tr>
+          <tr>
+            <td>Mukesh Sharma</td>
+            <td>Transworld Business Advisors of Metro West Boston</td>
+            <td><a href="tel:508-233-8075">508-233-8075</a></td>
+            <td><a href="mailto:msharma@tworld.com">msharma@tworld.com</a></td>
+            <td class="">—</td>
+          </tr></tbody>
+  </table>
+</div>
+</main>
+</body>
+</html>
